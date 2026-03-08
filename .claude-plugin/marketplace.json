@@ -1,0 +1,26 @@
+{
+  "name": "semantic",
+  "owner": {
+    "name": "HumanRupert",
+    "url": "https://github.com/HumanRupert"
+  },
+  "metadata": {
+    "description": "Official Lyceum Cloud plugin marketplace — run Python, Docker, Jupyter, and ML inference on GPU infrastructure from your AI agent."
+  },
+  "plugins": [
+    {
+      "name": "lyceum",
+      "source": "./",
+      "description": "Run Python scripts, Docker containers, Jupyter notebooks, and ML inference on Lyceum Cloud GPU infrastructure.",
+      "version": "1.0.0",
+      "author": {
+        "name": "HumanRupert"
+      },
+      "homepage": "https://lyceum.technology",
+      "repository": "https://github.com/HumanRupert/lyceum-skills",
+      "license": "MIT",
+      "keywords": ["gpu", "ml", "python", "docker", "jupyter", "inference", "cloud", "lyceum"],
+      "category": "infrastructure"
+    }
+  ]
+}

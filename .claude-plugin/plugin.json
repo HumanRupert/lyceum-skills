@@ -1,0 +1,13 @@
+{
+  "name": "lyceum",
+  "description": "Run Python scripts, Docker containers, Jupyter notebooks, and ML inference on Lyceum Cloud GPU infrastructure directly from your AI agent.",
+  "version": "1.0.0",
+  "author": {
+    "name": "HumanRupert",
+    "url": "https://github.com/HumanRupert"
+  },
+  "homepage": "https://lyceum.technology",
+  "repository": "https://github.com/HumanRupert/lyceum-skills",
+  "license": "MIT",
+  "keywords": ["gpu", "ml", "python", "docker", "jupyter", "inference", "cloud", "lyceum"]
+}
