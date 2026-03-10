@@ -5,7 +5,7 @@ description: >
   when the user needs to upload data before a run, download results after a run,
   browse what is in their cloud storage, or clean up old files. Storage is the
   bridge between the user's local machine and all Lyceum executions -- scripts
-  access it at /lyceum/storage/ at runtime. Triggers on: "upload my data",
+  access it at /job/work/ at runtime. Triggers on: "upload my data",
   "download the results", "what's in storage", "list my files", "download the
   model", "clean up storage", or any request to move files to/from Lyceum.
   Also run after any execution that saves output files, to show the user what
@@ -26,7 +26,7 @@ Upload, download, list, and delete files in Lyceum Cloud storage.
 ## How storage works
 
 Files uploaded to Lyceum storage are available inside any execution at
-`/lyceum/storage/<filename>`. Scripts write outputs back to `/lyceum/storage/`
+`/job/work/<filename>`. Scripts write outputs back to `/job/work/`
 and those files persist after the job finishes.
 
 ## Quick reference
@@ -47,8 +47,8 @@ file listing and ask which files they want to download locally.
 ## Storage path in scripts
 
 ```python
-df = pd.read_csv('/lyceum/storage/data/sales.csv')
-model.save('/lyceum/storage/models/trained_model.pt')
+df = pd.read_csv('/job/work/data/sales.csv')
+model.save('/job/work/models/trained_model.pt')
 ```
 
 ## Additional resources

@@ -21,7 +21,6 @@ lyceum python run <script-or-code> [options] [-- script-args...]
 | `--machine <type>` | `cpu` | Hardware profile (see Machine types below) |
 | `--requirements <spec>` | — | Requirements file path or space-separated package string |
 | `--import <module>` | — | Pre-import a module (repeatable) |
-| `--timeout <seconds>` | 300 | Max execution time in seconds |
 | `--file-name <name>` | — | Human-readable name for the execution |
 | `--detach` | false | Return immediately with execution ID; don't stream output |
 | `--callback <url>` | — | Webhook URL to notify on completion (requires `--detach`) |
@@ -62,25 +61,15 @@ Prints the current workspace config.
 
 ---
 
-## lyceum python logs
-
-Stream or retrieve logs for a detached execution.
-
-```
-lyceum python logs <execution_id>
-```
-
----
-
 ## Storage path in scripts
 
-Scripts access cloud storage via the `/lyceum/storage/` mount:
+Scripts access cloud storage via the `/job/work/` mount:
 
 ```python
 # Reading input uploaded via lyceum-storage
-df = pd.read_csv('/lyceum/storage/data/sales.csv')
+df = pd.read_csv('/job/work/data/sales.csv')
 
 # Writing output (persists after execution)
-model.save('/lyceum/storage/models/trained_model.pt')
-results.to_csv('/lyceum/storage/results/output.csv')
+model.save('/job/work/models/trained_model.pt')
+results.to_csv('/job/work/results/output.csv')
 ```

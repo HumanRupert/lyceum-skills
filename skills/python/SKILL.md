@@ -61,7 +61,7 @@ lyceum python run /tmp/lyceum_run.py --machine <type>
 ## After execution
 
 - Dump the full stdout/stderr output verbatim
-- If the script saved files to `/lyceum/storage/`, run `lyceum storage ls` and
+- If the script saved files to `/job/work/`, run `lyceum storage ls` and
   tell the user what is available to download (use `/lyceum:storage`)
 
 ## Error handling

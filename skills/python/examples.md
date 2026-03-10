@@ -51,15 +51,15 @@ Script receives `sys.argv = ['train.py', '--epochs', '50', '--batch-size', '64',
 
 ---
 
-## Run in background and poll later
+## Run in background and check later
 
 ```bash
 # Start detached
 lyceum python run train.py --machine gpu.a100 --detach --timeout 7200
 # Output: execution_id = exec_abc123
 
-# Stream logs when ready
-lyceum python logs exec_abc123
+# Check execution status
+lyceum workloads history
 ```
 
 ---
