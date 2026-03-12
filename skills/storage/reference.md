@@ -81,14 +81,14 @@ lyceum storage rmdir <remote-prefix> [options]
 ## Storage path in executions
 
 All Lyceum execution environments (Python, Docker, Compose, VM, Notebook) mount
-cloud storage at `/lyceum/storage/`. Use full paths in scripts:
+cloud storage at `/job/work/`. Use full paths in scripts:
 
 ```python
 # Read input
-with open('/lyceum/storage/config.json') as f:
+with open('/job/work/config.json') as f:
     config = json.load(f)
 
 # Write output (persists after execution)
-df.to_csv('/lyceum/storage/results/output.csv', index=False)
-torch.save(model.state_dict(), '/lyceum/storage/models/checkpoint.pt')
+df.to_csv('/job/work/results/output.csv', index=False)
+torch.save(model.state_dict(), '/job/work/models/checkpoint.pt')
 ```

@@ -96,7 +96,7 @@ lyceum storage rmdir temp/ --force
 # 1. Upload input data
 lyceum storage load ./sales_data.csv --key data/sales_data.csv
 
-# 2. Run the analysis (reads from /lyceum/storage/data/sales_data.csv)
+# 2. Run the analysis (reads from /job/work/data/sales_data.csv)
 lyceum python run analyze.py
 
 # 3. See what was saved
